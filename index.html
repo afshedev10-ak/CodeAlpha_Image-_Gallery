@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Gallery</h1>
+    <p class="subtitle">A curated collection of moments</p>
+  </header>
+
+  <nav class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+    <button class="filter-btn" data-filter="food">Food</button>
+    <button class="filter-btn" data-filter="travel">Travel</button>
+    <button class="filter-btn" data-filter="city">City</button>
+  </nav>
+
+  <main class="gallery" id="gallery">
+
+    <figure class="gallery-item" data-category="travel">
+      <img
+        src="assets/images/travel 1.webp"
+        data-full="assets/images/travel 1.webp"
+        width="800" height="600"
+        alt="Airplane wing above sunset clouds"
+        loading="eager" fetchpriority="high" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Above the Clouds</span>
+        <span class="cap-tag">Travel</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="travel">
+      <img
+        src="assets/images/travel 2.webp"
+        data-full="assets/images/travel 2.webp"
+        width="800" height="600"
+        alt="Colorful hot air balloons in the sky"
+        loading="eager" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Balloon Festival</span>
+        <span class="cap-tag">Travel</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="travel">
+      <img
+        src="assets/images/travel 3.webp"
+        data-full="assets/images/travel 3.webp"
+        width="800" height="600"
+        alt="Traveler with suitcase watching a plane at the airport"
+        loading="eager" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Departure Lounge</span>
+        <span class="cap-tag">Travel</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="city">
+      <img
+        src="assets/images/city 1.webp"
+        data-full="assets/images/city 1.webp"
+        width="800" height="600"
+        alt="New York street with the Chrysler Building"
+        loading="eager" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Chrysler Building View</span>
+        <span class="cap-tag">City</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="city">
+      <img
+        src="assets/images/city 2.webp"
+        data-full="assets/images/city 2.webp"
+        width="800" height="600"
+        alt="Aerial view of a foggy city skyline"
+        loading="lazy" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Misty Skyline</span>
+        <span class="cap-tag">City</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="city">
+      <img
+        src="assets/images/city 3.webp"
+        data-full="assets/images/city 3.webp"
+        width="800" height="600"
+        alt="Historic Flatiron building among skyscrapers"
+        loading="lazy" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Historic Flatiron</span>
+        <span class="cap-tag">City</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="city">
+      <img
+        src="assets/images/city 4.webp"
+        data-full="assets/images/city 4.webp"
+        width="800" height="600"
+        alt="Busy downtown street at dusk with traffic"
+        loading="lazy" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Downtown Dusk</span>
+        <span class="cap-tag">City</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="nature">
+      <img
+        src="assets/images/nature 1.webp"
+        data-full="assets/images/nature 1.webp"
+        width="800" height="600"
+        alt="Waterfall flowing under a stone bridge"
+        loading="lazy" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Multnomah Falls</span>
+        <span class="cap-tag">Nature</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="nature">
+      <img
+        src="assets/images/nature 2.webp"
+        data-full="assets/images/nature 2.webp"
+        width="800" height="600"
+        alt="Sunlight bursting through tree branches"
+        loading="lazy" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Sunlight Through Branches</span>
+        <span class="cap-tag">Nature</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="nature">
+      <img
+        src="assets/images/nature 3.webp"
+        data-full="assets/images/nature 3.webp"
+        width="800" height="600"
+        alt="Deer grazing in a meadow below Half Dome"
+        loading="lazy" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Half Dome Valley</span>
+        <span class="cap-tag">Nature</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="nature">
+      <img
+        src="assets/images/nature 4.webp"
+        data-full="assets/images/nature 4.webp"
+        width="800" height="600"
+        alt="Field of red poppies in bloom"
+        loading="lazy" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Poppy Field</span>
+        <span class="cap-tag">Nature</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="food">
+      <img
+        src="assets/images/food 1.webp"
+        data-full="assets/images/food 1.webp"
+        width="800" height="600"
+        alt="Slice of raspberry layer cake"
+        loading="lazy" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Raspberry Layer Cake</span>
+        <span class="cap-tag">Food</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="food">
+      <img
+        src="assets/images/food 2.webp"
+        data-full="assets/images/food 2.webp"
+        width="800" height="600"
+        alt="Stacked French toast with berries and banana"
+        loading="lazy" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Berry French Toast</span>
+        <span class="cap-tag">Food</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="food">
+      <img
+        src="assets/images/food 3.webp"
+        data-full="assets/images/food 3.webp"
+        width="800" height="600"
+        alt="Avocado and egg toast with spinach"
+        loading="lazy" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">Avocado &amp; Egg Toast</span>
+        <span class="cap-tag">Food</span>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="food">
+      <img
+        src="assets/images/food 4.webp"
+        data-full="assets/images/food 4.webp"
+        width="800" height="600"
+        alt="BBQ chicken pizza with pineapple and cilantro"
+        loading="lazy" decoding="async">
+      <figcaption class="overlay">
+        <span class="cap-title">BBQ Chicken Pizza</span>
+        <span class="cap-tag">Food</span>
+      </figcaption>
+    </figure>
+
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
+
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightbox-img">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
