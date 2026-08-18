@@ -6,7 +6,7 @@ It demonstrates a responsive **Image Gallery Web Application** built with vanill
 
 ## Live Demo
 
-
+https://afshedev10-codealpha.netlify.app/
 
 
 ## Features
